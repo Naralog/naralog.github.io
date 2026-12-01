@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>나라로그 | 여행 정보 모음</title>
+<title>나라로그 | 내돈내산 여행 정보 모음</title>
 <meta name="description" content="여행 크리에이터 나라로그가 직접 다녀와서 정리한 여행 코스·숙소 비교 모음. 도쿄·오사카·후쿠오카·삿포로·타이베이·발리·베네치아.">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="/favicon-192.png" sizes="192x192">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:site_name" content="나라로그">
 <meta property="og:type" content="website">
-<meta property="og:title" content="나라로그 | 여행 정보 모음">
+<meta property="og:title" content="나라로그 | 내돈내산 여행 정보 모음">
 <meta property="og:description" content="직접 다녀온 여행만 기록해요. 도쿄·오사카·후쿠오카·삿포로·타이베이·발리·베네치아 여행 코스와 숙소 비교.">
 <meta property="og:image" content="https://naralog.github.io/og-naralog.jpg">
 <meta property="og:url" content="https://naralog.github.io/">
@@ -25,6 +25,13 @@ a:hover{color:inherit}
 .card{transition:transform .25s, box-shadow .25s}
 .card:hover{transform:translateY(-4px);box-shadow:0 22px 40px -20px rgba(216,70,44,.40)}
 .navlink:hover{background:#ffeedd;color:#d8462c}
+@media (max-width:560px){
+  .brand{font-size:17px !important; gap:8px !important}
+  .topnav{gap:0 !important}
+  .topnav .navlink{font-size:13px !important; padding:8px 7px !important}
+  .maptag{left:10px !important; bottom:10px !important; padding:8px 12px !important}
+  h1{font-size:40px !important}
+}
 </style>
 </head>
 <body>
@@ -32,11 +39,11 @@ a:hover{color:inherit}
 
 <header style="position:sticky; top:0; z-index:10; background:rgba(255,248,239,0.92); border-bottom:1px solid rgba(51,36,29,0.10)">
 <div style="max-width:1120px; margin:0 auto; padding:0 22px; height:60px; display:flex; align-items:center; justify-content:space-between; gap:16px">
-<a href="https://naralog.github.io/" style="display:flex; align-items:center; gap:10px; font-weight:800; font-size:19px">
+<a class="brand" href="https://naralog.github.io/" style="display:flex; align-items:center; gap:10px; font-weight:800; font-size:19px; white-space:nowrap; flex-shrink:0">
 <img src="/favicon-192.png" alt="나라로그 로고" style="width:32px; height:32px; border-radius:50%; object-fit:cover; border:2px solid #fff">
 <span>나라로그</span>
 </a>
-<nav aria-label="지역 바로가기" style="display:flex; gap:6px; flex-wrap:wrap">
+<nav class="topnav" aria-label="지역 바로가기" style="display:flex; gap:6px; flex-wrap:nowrap; white-space:nowrap">
 <a class="navlink" href="#japan" style="font-size:14px; font-weight:700; color:#7a6257; padding:8px 12px; border-radius:999px">일본</a>
 <a class="navlink" href="#taiwan" style="font-size:14px; font-weight:700; color:#7a6257; padding:8px 12px; border-radius:999px">대만</a>
 <a class="navlink" href="#asia" style="font-size:14px; font-weight:700; color:#7a6257; padding:8px 12px; border-radius:999px">동남아</a>
@@ -60,7 +67,7 @@ a:hover{color:inherit}
 
 <div style="flex:1 1 100%; position:relative">
 <img src="world-map.jpg" alt="나라로그가 다녀온 도시를 표시한 세계 지도: 도쿄, 오사카, 후쿠오카, 삿포로, 타이베이, 발리 우붓, 베네치아" style="width:100%; aspect-ratio:1600/622; object-fit:cover; border-radius:28px; border:1px solid rgba(51,36,29,0.08); box-shadow:0 30px 60px -30px rgba(216,70,44,0.35)">
-<div style="position:absolute; left:-18px; bottom:28px; background:#fff; border-radius:16px; padding:12px 16px; box-shadow:0 14px 34px -20px rgba(216,70,44,0.35); font-size:13px; line-height:1.45">
+<div class="maptag" style="position:absolute; left:-18px; bottom:28px; background:#fff; border-radius:16px; padding:12px 16px; box-shadow:0 14px 34px -20px rgba(216,70,44,0.35); font-size:13px; line-height:1.45">
 <div style="font-size:15px; font-weight:800">나라로그</div>
 
 </div>
