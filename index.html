@@ -1,49 +1,248 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>나라로그 | 여행 정보 모음</title>
-  <meta name="description" content="여행 크리에이터 나라로그가 직접 다녀와서 정리한 여행 코스·숙소 비교 모음. 도쿄·오사카·후쿠오카·삿포로·타이베이·발리·베네치아.">
-    <link rel="icon" href="/favicon.ico" sizes="any">
-  <link rel="icon" type="image/png" href="/favicon-192.png" sizes="192x192">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <meta property="og:site_name" content="나라로그">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="나라로그 | 여행 정보 모음">
-  <meta property="og:image" content="https://naralog.github.io/og-naralog.jpg">
-  <meta property="og:url" content="https://naralog.github.io/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>나라로그 | 내돈내산 여행 정보 모음</title>
+<meta name="description" content="여행 크리에이터 나라로그가 직접 다녀와서 정리한 여행 코스·숙소 비교 모음. 도쿄·오사카·후쿠오카·삿포로·타이베이·발리·베네치아.">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/favicon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:site_name" content="나라로그">
+<meta property="og:type" content="website">
+<meta property="og:title" content="나라로그 | 내돈내산 여행 정보 모음">
+<meta property="og:description" content="직접 다녀온 여행만 기록해요. 도쿄·오사카·후쿠오카·삿포로·타이베이·발리·베네치아 여행 코스와 숙소 비교.">
+<meta property="og:image" content="https://naralog.github.io/og-naralog.jpg">
+<meta property="og:url" content="https://naralog.github.io/">
+<link rel="canonical" href="https://naralog.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#fff8ef}
+a{color:inherit;text-decoration:none}
+a:hover{color:inherit}
+.card{transition:transform .25s, box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 22px 40px -20px rgba(216,70,44,.40)}
+.navlink:hover{background:#ffeedd;color:#d8462c}
+</style>
 </head>
-<body style="font-family:sans-serif; max-width:640px; margin:40px auto; padding:0 20px; line-height:1.8;">
-  <h1>나라로그</h1>
-  <p>여행 크리에이터 나라로그가 직접 다녀와서 정리한 여행 코스와 숙소 비교 모음이에요.</p>
+<body>
+<div style="font-family:'Noto Sans KR',system-ui,sans-serif; color:#33241d; background:#fff8ef; line-height:1.65; letter-spacing:-0.01em; min-height:100vh">
 
-  <h2>일본</h2>
-  <ul>
-    <li><a href="https://naralog.github.io/tokyo-travel/">도쿄 자유여행 3박4일 코스와 경비 총정리</a></li>
-    <li><a href="https://naralog.github.io/Tokyo-hotels/">도쿄 숙소 위치 추천 (롯폰기·신주쿠·긴자)</a></li>
-    <li><a href="https://naralog.github.io/osaka-pass/">오사카 주유패스 무료입장 관광지 전체 지도</a></li>
-    <li><a href="https://naralog.github.io/oska-hotels/">오사카 숙소 추천 4곳 (우메다·난바)</a></li>
-    <li><a href="https://naralog.github.io/fukuoka-travel/">후쿠오카 3박4일 가족여행 코스</a></li>
-    <li><a href="https://naralog.github.io/fukuoka-hotels/">후쿠오카 하카타 숙소 비교 (미쓰이가든 vs 더블라썸)</a></li>
-    <li><a href="https://naralog.github.io/Sapporo-summer/">여름 삿포로 3박 4일 여행기</a></li>
-    <li><a href="https://naralog.github.io/Japan-travel_checklist/">일본 여행 준비물 체크리스트</a></li>
-  </ul>
+<header style="position:sticky; top:0; z-index:10; background:rgba(255,248,239,0.92); border-bottom:1px solid rgba(51,36,29,0.10)">
+<div style="max-width:1120px; margin:0 auto; padding:0 22px; height:60px; display:flex; align-items:center; justify-content:space-between; gap:16px">
+<a href="https://naralog.github.io/" style="display:flex; align-items:center; gap:10px; font-weight:800; font-size:19px">
+<img src="/favicon-192.png" alt="나라로그 로고" style="width:32px; height:32px; border-radius:50%; object-fit:cover; border:2px solid #fff">
+<span>나라로그</span>
+</a>
+<nav aria-label="지역 바로가기" style="display:flex; gap:6px; flex-wrap:wrap">
+<a class="navlink" href="#japan" style="font-size:14px; font-weight:700; color:#7a6257; padding:8px 12px; border-radius:999px">일본</a>
+<a class="navlink" href="#taiwan" style="font-size:14px; font-weight:700; color:#7a6257; padding:8px 12px; border-radius:999px">대만</a>
+<a class="navlink" href="#asia" style="font-size:14px; font-weight:700; color:#7a6257; padding:8px 12px; border-radius:999px">동남아</a>
+<a class="navlink" href="#europe" style="font-size:14px; font-weight:700; color:#7a6257; padding:8px 12px; border-radius:999px">유럽</a>
+</nav>
+</div>
+</header>
 
-  <h2>대만</h2>
-  <ul>
-    <li><a href="https://naralog.github.io/taiwan-travel/">타이베이 4박 5일 여행기</a></li>
-    <li><a href="https://naralog.github.io/taipei-hotels/">타이베이 숙소 3곳 비교 (시먼딩·메인역·반차오)</a></li>
-  </ul>
+<section style="padding:56px 0 40px">
+<div style="max-width:1120px; margin:0 auto 8px; padding:0 22px; box-sizing:border-box">
+<div style="display:inline-flex; align-items:center; gap:8px; font-size:13px; font-weight:700; color:#c0391f; background:#fff; border:1px solid rgba(51,36,29,0.10); padding:6px 12px; border-radius:999px; margin-bottom:20px"><span style="width: 7px; height: 7px; border-radius: 50%; background: rgb(224, 80, 47)"></span>여행 크리에이터 나라로그</div>
+<h1 style="font-size:56px; line-height:1.18; letter-spacing:-0.035em; margin:0 0 18px; font-weight:800">여행을&nbsp;<span style="color: rgb(224, 80, 47)">기록해요</span></h1>
 
-  <h2>동남아</h2>
-  <ul>
-    <li><a href="https://naralog.github.io/bali-ubud/">발리 우붓 숙소 비교 (고우타마 홈스테이 vs 카펠라 우붓)</a></li>
-  </ul>
+<div style="display:flex; gap:28px; flex-wrap:wrap; margin-bottom:30px">
+<div></div>
+<div></div>
+<div></div>
+</div>
 
-  <h2>유럽</h2>
-  <ul>
-    <li><a href="https://naralog.github.io/venice-travel/">베네치아 1박 2일 여행코스와 부라노섬 후기</a></li>
-  </ul>
+</div><div style="max-width:1120px; margin:0 auto; padding:0 22px; display:flex; flex-wrap:wrap; gap:48px; align-items:center">
+
+<div style="flex:1 1 100%; position:relative">
+<img src="img/world-map.jpg" alt="나라로그가 다녀온 도시를 표시한 세계 지도: 도쿄, 오사카, 후쿠오카, 삿포로, 타이베이, 발리 우붓, 베네치아" style="width:100%; aspect-ratio:1600/622; object-fit:cover; border-radius:28px; border:1px solid rgba(51,36,29,0.08); box-shadow:0 30px 60px -30px rgba(216,70,44,0.35)">
+<div style="position:absolute; left:-18px; bottom:28px; background:#fff; border-radius:16px; padding:12px 16px; box-shadow:0 14px 34px -20px rgba(216,70,44,0.35); font-size:13px; line-height:1.45">
+<div style="font-size:15px; font-weight:800">나라로그</div>
+
+</div>
+</div>
+</div>
+</section>
+
+<section id="japan" style="padding:40px 0 16px">
+<div style="max-width:1120px; margin:0 auto; padding:0 22px">
+<div style="display:flex; align-items:baseline; gap:12px; margin-bottom:20px; flex-wrap:wrap">
+<h2 style="font-size:30px; margin:0; letter-spacing:-0.03em">일본</h2>
+<span style="font-size:14px; color:#7a6257">도쿄 · 오사카 · 후쿠오카 · 삿포로</span>
+</div>
+<div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(300px, 1fr)); gap:22px">
+
+<a class="card" href="https://naralog.github.io/tokyo-travel/" style="background:#fff; border-radius:22px; overflow:hidden; border:1px solid rgba(51,36,29,0.10); display:flex; flex-direction:column">
+<img src="img/tokyo-travel.jpg" alt="도쿄 신주쿠 밤거리" style="width: 100%; aspect-ratio: 1200/630; object-fit: cover; object-position: 50% 100%">
+<div style="padding:16px 18px 20px; display:flex; flex-direction:column; gap:8px; flex:1">
+<span style="align-self:flex-start; font-size:12px; font-weight:700; padding:4px 10px; border-radius:999px; background:#fff0ea; color:#c0391f">여행 코스</span>
+<h3 style="margin:0; font-size:18px; line-height:1.4">도쿄 자유여행 3박4일 코스와 경비 총정리</h3>
+<p style="margin:0; font-size:14px; color:#7a6257">신주쿠·해리포터 스튜디오·디즈니씨·긴자를 잇는 일정과 실제 경비</p>
+<span style="margin-top:auto; padding-top:6px; font-size:14px; font-weight:700; color:#e0502f">자세히 보기 →</span>
+</div>
+</a>
+
+<a class="card" href="https://naralog.github.io/Tokyo-hotels/" style="background:#fff; border-radius:22px; overflow:hidden; border:1px solid rgba(51,36,29,0.10); display:flex; flex-direction:column">
+<img src="img/tokyo-hotels.jpg" alt="도쿄 호텔 창밖 노을 풍경" style="width: 100%; aspect-ratio: 1200/630; object-fit: cover; object-position: 50% 19.7418%">
+<div style="padding:16px 18px 20px; display:flex; flex-direction:column; gap:8px; flex:1">
+<span style="align-self:flex-start; font-size:12px; font-weight:700; padding:4px 10px; border-radius:999px; background:#e8f7f9; color:#0a6f7d">숙소 비교</span>
+<h3 style="margin:0; font-size:18px; line-height:1.4">도쿄 숙소 위치 추천 (롯폰기·신주쿠·긴자)</h3>
+<p style="margin:0; font-size:14px; color:#7a6257">세 지역에 직접 묵어보고 여행 스타일별로 어디가 맞는지 정리</p>
+<span style="margin-top:auto; padding-top:6px; font-size:14px; font-weight:700; color:#e0502f">자세히 보기 →</span>
+</div>
+</a>
+
+<a class="card" href="https://naralog.github.io/osaka-pass/" style="background:#fff; border-radius:22px; overflow:hidden; border:1px solid rgba(51,36,29,0.10); display:flex; flex-direction:column">
+<img alt="오사카 도톤보리 야경" style="width: 100%; aspect-ratio: 1200/630; object-fit: cover; object-position: 50% 24.7334%" src="img/osaka-pass.jpg">
+<div style="padding:16px 18px 20px; display:flex; flex-direction:column; gap:8px; flex:1">
+<span style="align-self:flex-start; font-size:12px; font-weight:700; padding:4px 10px; border-radius:999px; background:#fff4dc; color:#9a5700">지도 가이드</span>
+<h3 style="margin:0; font-size:18px; line-height:1.4">오사카 주유패스 무료입장 관광지 전체 지도</h3>
+<p style="margin:0; font-size:14px; color:#7a6257">무료입장 관광시설 39곳을 구글 지도와 정가로 한눈에</p>
+<span style="margin-top:auto; padding-top:6px; font-size:14px; font-weight:700; color:#e0502f">자세히 보기 →</span>
+</div>
+</a>
+
+<a class="card" href="https://naralog.github.io/oska-hotels/" style="background:#fff; border-radius:22px; overflow:hidden; border:1px solid rgba(51,36,29,0.10); display:flex; flex-direction:column">
+<img src="img/osaka-hotels.jpg" alt="오사카 호텔 객실" style="width:100%; aspect-ratio:1200/630; object-fit:cover">
+<div style="padding:16px 18px 20px; display:flex; flex-direction:column; gap:8px; flex:1">
+<span style="align-self:flex-start; font-size:12px; font-weight:700; padding:4px 10px; border-radius:999px; background:#e8f7f9; color:#0a6f7d">숙소 비교</span>
+<h3 style="margin:0; font-size:18px; line-height:1.4">오사카 숙소 추천 4곳 (우메다·난바)</h3>
+<p style="margin:0; font-size:14px; color:#7a6257">내돈내산으로 묵어본 숙소 4곳을 여행 스타일별로 비교</p>
+<span style="margin-top:auto; padding-top:6px; font-size:14px; font-weight:700; color:#e0502f">자세히 보기 →</span>
+</div>
+</a>
+
+<a class="card" href="https://naralog.github.io/fukuoka-travel/" style="background:#fff; border-radius:22px; overflow:hidden; border:1px solid rgba(51,36,29,0.10); display:flex; flex-direction:column">
+<img alt="후쿠오카 붉은 등이 켜진 골목" style="width: 100%; aspect-ratio: 1200/630; object-fit: cover; object-position: 50% 81.8055%" src="img/fukuoka-travel.jpg">
+<div style="padding:16px 18px 20px; display:flex; flex-direction:column; gap:8px; flex:1">
+<span style="align-self:flex-start; font-size:12px; font-weight:700; padding:4px 10px; border-radius:999px; background:#fff0ea; color:#c0391f">여행 코스</span>
+<h3 style="margin:0; font-size:18px; line-height:1.4">후쿠오카 3박4일 가족여행 코스</h3>
+<p style="margin:0; font-size:14px; color:#7a6257">하카타 거점으로 마린월드·오호리공원·유후인까지 이동 부담 없는 일정</p>
+<span style="margin-top:auto; padding-top:6px; font-size:14px; font-weight:700; color:#e0502f">자세히 보기 →</span>
+</div>
+</a>
+
+<a class="card" href="https://naralog.github.io/fukuoka-hotels/" style="background:#fff; border-radius:22px; overflow:hidden; border:1px solid rgba(51,36,29,0.10); display:flex; flex-direction:column">
+<img src="img/fukuoka-hotels.jpg" alt="후쿠오카 하카타 호텔 객실" style="width:100%; aspect-ratio:1200/630; object-fit:cover">
+<div style="padding:16px 18px 20px; display:flex; flex-direction:column; gap:8px; flex:1">
+<span style="align-self:flex-start; font-size:12px; font-weight:700; padding:4px 10px; border-radius:999px; background:#e8f7f9; color:#0a6f7d">숙소 비교</span>
+<h3 style="margin:0; font-size:18px; line-height:1.4">후쿠오카 하카타 숙소 비교 (미쓰이가든 vs 더블라썸)</h3>
+<p style="margin:0; font-size:14px; color:#7a6257">하카타역 근처 두 호텔에 직접 묵어보고 비교한 후기</p>
+<span style="margin-top:auto; padding-top:6px; font-size:14px; font-weight:700; color:#e0502f">자세히 보기 →</span>
+</div>
+</a>
+
+<a class="card" href="https://naralog.github.io/Sapporo-summer/" style="background:#fff; border-radius:22px; overflow:hidden; border:1px solid rgba(51,36,29,0.10); display:flex; flex-direction:column">
+<img src="img/sapporo-summer.jpg" alt="홋카이도 라벤더 꽃밭" style="width:100%; aspect-ratio:1200/630; object-fit:cover">
+<div style="padding:16px 18px 20px; display:flex; flex-direction:column; gap:8px; flex:1">
+<span style="align-self:flex-start; font-size:12px; font-weight:700; padding:4px 10px; border-radius:999px; background:#fdeef6; color:#b02f74">여행기</span>
+<h3 style="margin:0; font-size:18px; line-height:1.4">여름 삿포로 3박 4일 여행기</h3>
+<p style="margin:0; font-size:14px; color:#7a6257">후라노·비에이 라벤더와 시원한 날씨, 숙소·맛집·경비까지</p>
+<span style="margin-top:auto; padding-top:6px; font-size:14px; font-weight:700; color:#e0502f">자세히 보기 →</span>
+</div>
+</a>
+
+<a class="card" href="https://naralog.github.io/Japan-travel_checklist/" style="background:#fff; border-radius:22px; overflow:hidden; border:1px solid rgba(51,36,29,0.10); display:flex; flex-direction:column">
+<img alt="도쿄 밤거리 횡단보도 앞에 선 나라로그" style="width:100%; aspect-ratio:1200/630; object-fit:cover" src="img/japan-checklist.jpg">
+<div style="padding:16px 18px 20px; display:flex; flex-direction:column; gap:8px; flex:1">
+<span style="align-self:flex-start; font-size:12px; font-weight:700; padding:4px 10px; border-radius:999px; background:#eef0ff; color:#3f48b5">체크리스트</span>
+<h3 style="margin:0; font-size:18px; line-height:1.4">일본 여행 준비물 체크리스트</h3>
+<p style="margin:0; font-size:14px; color:#7a6257">출발 전날 밤 하나씩 체크하며 짐 싸기. 체크 상태는 자동 저장돼요</p>
+<span style="margin-top:auto; padding-top:6px; font-size:14px; font-weight:700; color:#e0502f">체크하러 가기 →</span>
+</div>
+</a>
+
+</div>
+</div>
+</section>
+
+<section id="taiwan" style="padding:40px 0 16px">
+<div style="max-width:1120px; margin:0 auto; padding:0 22px">
+<div style="display:flex; align-items:baseline; gap:12px; margin-bottom:20px; flex-wrap:wrap">
+<h2 style="font-size:30px; margin:0; letter-spacing:-0.03em">대만</h2>
+<span style="font-size:14px; color:#7a6257">타이베이</span>
+</div>
+<div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(300px, 1fr)); gap:22px">
+
+<a class="card" href="https://naralog.github.io/taiwan-travel/" style="background:#fff; border-radius:22px; overflow:hidden; border:1px solid rgba(51,36,29,0.10); display:flex; flex-direction:column">
+<img src="img/taiwan-travel.jpg" alt="타이베이 시내 전망" style="width:100%; aspect-ratio:1200/630; object-fit:cover">
+<div style="padding:16px 18px 20px; display:flex; flex-direction:column; gap:8px; flex:1">
+<span style="align-self:flex-start; font-size:12px; font-weight:700; padding:4px 10px; border-radius:999px; background:#fdeef6; color:#b02f74">여행기</span>
+<h3 style="margin:0; font-size:18px; line-height:1.4">타이베이 4박 5일 여행기</h3>
+<p style="margin:0; font-size:14px; color:#7a6257">시먼딩·예스진지 투어·단수이 일몰·101 야경, 처음 가는 대만 자유여행 코스</p>
+<span style="margin-top:auto; padding-top:6px; font-size:14px; font-weight:700; color:#e0502f">자세히 보기 →</span>
+</div>
+</a>
+
+<a class="card" href="https://naralog.github.io/taipei-hotels/" style="background:#fff; border-radius:22px; overflow:hidden; border:1px solid rgba(51,36,29,0.10); display:flex; flex-direction:column">
+<img src="img/taipei-hotels.jpg" alt="타이베이 호텔 객실" style="width:100%; aspect-ratio:1200/630; object-fit:cover">
+<div style="padding:16px 18px 20px; display:flex; flex-direction:column; gap:8px; flex:1">
+<span style="align-self:flex-start; font-size:12px; font-weight:700; padding:4px 10px; border-radius:999px; background:#e8f7f9; color:#0a6f7d">숙소 비교</span>
+<h3 style="margin:0; font-size:18px; line-height:1.4">타이베이 숙소 3곳 비교 (시먼딩·메인역·반차오)</h3>
+<p style="margin:0; font-size:14px; color:#7a6257">세 지역 호텔에 직접 묵어보고 위치·객실·가격을 비교</p>
+<span style="margin-top:auto; padding-top:6px; font-size:14px; font-weight:700; color:#e0502f">자세히 보기 →</span>
+</div>
+</a>
+
+</div>
+</div>
+</section>
+
+<section id="asia" style="padding:40px 0 16px">
+<div style="max-width:1120px; margin:0 auto; padding:0 22px">
+<div style="display:flex; align-items:baseline; gap:12px; margin-bottom:20px; flex-wrap:wrap">
+<h2 style="font-size:30px; margin:0; letter-spacing:-0.03em">동남아</h2>
+<span style="font-size:14px; color:#7a6257">발리</span>
+</div>
+<div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(300px, 1fr)); gap:22px">
+
+<a class="card" href="https://naralog.github.io/bali-ubud/" style="background:#fff; border-radius:22px; overflow:hidden; border:1px solid rgba(51,36,29,0.10); display:flex; flex-direction:column">
+<img src="img/bali-ubud.jpg" alt="발리 우붓 마을 지붕 풍경" style="width:100%; aspect-ratio:1200/630; object-fit:cover">
+<div style="padding:16px 18px 20px; display:flex; flex-direction:column; gap:8px; flex:1">
+<span style="align-self:flex-start; font-size:12px; font-weight:700; padding:4px 10px; border-radius:999px; background:#e8f7f9; color:#0a6f7d">숙소 비교</span>
+<h3 style="margin:0; font-size:18px; line-height:1.4">발리 우붓 숙소 비교 (고우타마 홈스테이 vs 카펠라 우붓)</h3>
+<p style="margin:0; font-size:14px; color:#7a6257">시내 가성비 숙소와 정글 속 럭셔리 리조트, 목적별로 골라요</p>
+<span style="margin-top:auto; padding-top:6px; font-size:14px; font-weight:700; color:#e0502f">자세히 보기 →</span>
+</div>
+</a>
+
+</div>
+</div>
+</section>
+
+<section id="europe" style="padding:40px 0 16px">
+<div style="max-width:1120px; margin:0 auto; padding:0 22px">
+<div style="display:flex; align-items:baseline; gap:12px; margin-bottom:20px; flex-wrap:wrap">
+<h2 style="font-size:30px; margin:0; letter-spacing:-0.03em">유럽</h2>
+<span style="font-size:14px; color:#7a6257">베네치아</span>
+</div>
+<div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(300px, 1fr)); gap:22px">
+
+<a class="card" href="https://naralog.github.io/venice-travel/" style="background:#fff; border-radius:22px; overflow:hidden; border:1px solid rgba(51,36,29,0.10); display:flex; flex-direction:column">
+<img src="img/venice-travel.jpg" alt="베네치아 노을과 범선" style="width:100%; aspect-ratio:1200/630; object-fit:cover">
+<div style="padding:16px 18px 20px; display:flex; flex-direction:column; gap:8px; flex:1">
+<span style="align-self:flex-start; font-size:12px; font-weight:700; padding:4px 10px; border-radius:999px; background:#fff0ea; color:#c0391f">여행 코스</span>
+<h3 style="margin:0; font-size:18px; line-height:1.4">베네치아 1박 2일 여행코스와 부라노섬 후기</h3>
+<p style="margin:0; font-size:14px; color:#7a6257">메스트레 숙소, 부라노섬, 야경투어까지 직접 다녀온 일정</p>
+<span style="margin-top:auto; padding-top:6px; font-size:14px; font-weight:700; color:#e0502f">자세히 보기 →</span>
+</div>
+</a>
+
+</div>
+</div>
+</section>
+
+<footer style="margin-top:56px; padding:36px 0 44px; border-top:1px solid rgba(51,36,29,0.10); color:#7a6257; font-size:14px">
+<div style="max-width:1120px; margin:0 auto; padding:0 22px; display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap">
+<div><b style="color:#33241d">나라로그</b> · 직접 다녀온 여행만 기록해요</div>
+<div>© 2026 Naralog</div>
+</div>
+</footer>
+
+</div>
 </body>
 </html>
